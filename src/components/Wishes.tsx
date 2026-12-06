@@ -54,7 +54,7 @@ export const Wishes: React.FC = () => {
       <div className="w-full max-w-md">
         <SectionHeading eyebrow="නවයුවළට" title="සුබපැතුම් සහ ආශීර්වාද" />
         <motion.p {...fadeUp(0.1)} className="mt-4 mb-8 text-center text-sm sm:text-base leading-relaxed" style={{ color: INK }}>
-          නව ජීවන ගමනක් අරඹන {GROOM_NAME} &amp; {BRIDE_NAME} හට ඔබගේ සුබපැතුම් වචන කිහිපයක් තබා යන්න.
+          නව ජීවන ගමනක් අරඹන {GROOM_NAME} සහ {BRIDE_NAME} හට ඔබගේ සුබපැතුම් වචන කිහිපයක් තබා යන්න.
         </motion.p>
 
         <motion.div

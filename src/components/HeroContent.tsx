@@ -99,7 +99,7 @@ export const HeroContent: React.FC = () => (
       </motion.div>
 
       <motion.p variants={itemVariants} className="mt-8 text-sm sm:text-base leading-[1.9] max-w-[28ch]" style={{ fontFamily: FONT.sinhala, color: C.ink }}>
-        ඔවුන්ගේ විවාහ මංගල්‍යය සැමරීමට ඔබගේ ගෞරවනීය පැමිණීම අපේක්ෂා කරමු
+        අපගේ විවාහ මංගල්‍යය සැමරීමට ඔබගේ ගෞරවනීය පැමිණීම අපේක්ෂා කරමු
       </motion.p>
 
       {/* Date block: weekday | day | month, year beneath */}

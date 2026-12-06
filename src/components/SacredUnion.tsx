@@ -40,7 +40,7 @@ export const SacredUnion: React.FC = () => (
             <Divider className="my-6" />
 
             <p className="text-[13px] sm:text-[15px] leading-[1.9] max-w-[26ch] mx-auto" style={{ fontFamily: FONT.sinhala, color: C.ink }}>
-              ඔවුන්ගේ විවාහ මංගල්‍යය සැමරීමට ඔබගේ ගෞරවනීය පැමිණීම අපේක්ෂා කරමු
+              අපගේ විවාහ මංගල්‍යය සැමරීමට ඔබගේ ගෞරවනීය පැමිණීම අපේක්ෂා කරමු
             </p>
 
             {/* Date: month | day | weekday, then year */}

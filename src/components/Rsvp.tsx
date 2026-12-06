@@ -62,9 +62,9 @@ export const Rsvp: React.FC = () => {
       <div className="pointer-events-none absolute inset-0" style={lattice(C.gold, 0.12)} aria-hidden="true" />
       <div className="relative w-full max-w-md">
         <div className="w-full relative z-10">
-          <SectionHeading eyebrow="ඔබගේ පැමිණීම" title="කරුණාකර පිළිතුරු දෙන්න" />
+          <SectionHeading title="පැමිණීම දන්වන්න" />
           <motion.p {...fadeUp(0.1)} className="mt-4 mb-8 text-center text-sm sm:text-base leading-relaxed" style={{ color: INK }}>
-            ඔබගේ පැමිණීම අපට ඉමහත් සතුටකි. ඔබට සහභාගී විය හැකිදැයි කරුණාකර අපට දන්වන්න.
+            ඔබගේ පැමිණීම අපට මහත් සතුටකි. කරුණාකර කලින් දන්වන්න.
           </motion.p>
 
           {/* Reserved seats badge (only for personalised links that carry ?seats=) */}
