@@ -63,8 +63,8 @@ export const CoupleDetails: React.FC = () => {
       <SectionHeading eyebrow="මනාලයා සහ මනාලිය" title="නවයුවළ" className="mb-10 sm:mb-14" />
 
       <div className="mx-auto max-w-3xl grid grid-cols-2 gap-4 sm:gap-12 items-start">
-        <Person role="මනාලයා" name={GROOM_NAME} relation="ආදරණීය පුත්‍රයා" parents={GROOM_PARENTS} image="/new/groom-cartoon.webp" from={-30} />
-        <Person role="මනාලිය" name={BRIDE_NAME} relation="ආදරණීය දියණිය" parents={BRIDE_PARENTS} image="/new/bride-cartoon.webp" from={30} />
+        <Person role="මනාලයා" name={GROOM_NAME} relation="ආදරණීය පුත්‍රයා" parents={GROOM_PARENTS} image="/new/groom.webp" from={-30} />
+        <Person role="මනාලිය" name={BRIDE_NAME} relation="ආදරණීය දියණිය" parents={BRIDE_PARENTS} image="/new/bride.webp" from={30} />
       </div>
     </section>
   );
