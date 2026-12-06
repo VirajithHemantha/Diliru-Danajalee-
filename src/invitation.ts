@@ -2,7 +2,7 @@
 // The admin link generator and every section of the site read from here.
 
 export const GROOM_NAME = 'දිලිරු';
-export const BRIDE_NAME = 'දනජලී';
+export const BRIDE_NAME = 'ධනන්ජලි';
 export const GROOM_PARENTS = 'අරියදාස මහතා සහ මහත්මිය';
 export const BRIDE_PARENTS = 'ජයසුන්දර මහතා සහ මහත්මිය';
 /** Family names, for the hero's "… මහතාගේ සහ එම මහත්මියගේ" lines. */
@@ -25,10 +25,10 @@ export const WEDDING = {
   dateLong: '2027 පෙබරවාරි 04 බ්‍රහස්පතින්දා',
   dateDots: '04 . 02 . 2027',
   dateSlash: '04/02/2027',
-  hours: 'පෙ.ව. 9.32 සිට ප.ව. 4.08 දක්වා',
-  register: 'පෙ.ව. 9.32',
+  hours: 'පෙ.ව. 9.30 සිට ප.ව. 4.15 දක්වා',
+  register: 'පෙ.ව. 9.30',
   poruwa: 'පෙ.ව. 10.16',
-  goingAway: 'ප.ව. 4.08',
+  goingAway: 'ප.ව. 4.15',
   hall: 'පාපා පැලස්',
   hotel: 'Papaa Palace',
   address: 'අංක 17, මැදකැටිය පාර, තංගල්ල',
