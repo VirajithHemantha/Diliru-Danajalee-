@@ -4,8 +4,8 @@ import path from 'path';
 import {defineConfig, loadEnv, type Plugin} from 'vite';
 
 const SHARE_FAVICON_PATH = '/my/pexels-framesbygaurav-37380244.jpg';
-const SHARE_IMAGE_PATH = '/og-image.jpg';
-const DEFAULT_SITE_URL = 'https://isuru-and-amanda-weddinginvitation.vercel.app';
+const SHARE_IMAGE_PATH = '/og-diliru-danajalee.jpg';
+const DEFAULT_SITE_URL = 'https://diliru-danajalee-wedding.vercel.app';
 
 function getSiteUrl(env: Record<string, string>): string {
   const configured = env.VITE_SITE_URL?.trim();
