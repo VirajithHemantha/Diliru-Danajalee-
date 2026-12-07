@@ -5,7 +5,6 @@ import { FloatingPetals } from '../components/FloatingPetals';
 import { Footer } from '../components/Footer';
 import { IntroVideo } from '../components/IntroVideo';
 import { HeroContent } from '../components/HeroContent';
-import { CoupleDetails } from '../components/CoupleDetails';
 import { SacredUnion } from '../components/SacredUnion';
 import { Countdown } from '../components/Countdown';
 import { GuestGreeting } from '../components/GuestGreeting';
@@ -82,7 +81,6 @@ export const Home: React.FC = () => {
             
             <Countdown targetDate={WEDDING.date} />
 
-            <CoupleDetails />
             <SacredUnion />
             <Rsvp />
             <Wishes />
