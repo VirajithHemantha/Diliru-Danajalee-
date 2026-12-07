@@ -83,7 +83,7 @@ export const Rsvp: React.FC = () => {
               <span className="text-left leading-snug">
                 <span className="block text-xs" style={{ color: GOLD }}>ඔබ වෙනුවෙන් වෙන් කළ</span>
                 <span className="block font-bold text-base sm:text-lg" style={{ color: GOLD_DEEP }}>
-                  ආසන {reservedSeats}
+                  ආසන ගණන {reservedSeats}
                 </span>
               </span>
             </motion.div>

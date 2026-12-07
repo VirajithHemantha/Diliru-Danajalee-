@@ -2,7 +2,7 @@
 // The admin link generator and every section of the site read from here.
 
 export const GROOM_NAME = 'දිලිරු';
-export const BRIDE_NAME = 'ධනන්ජලි';
+export const BRIDE_NAME = 'ධනංජලී';
 export const GROOM_PARENTS = 'අරියදාස මහතා සහ මහත්මිය';
 export const BRIDE_PARENTS = 'ජයසුන්දර මහතා සහ මහත්මිය';
 /** Family names, for the hero's "… මහතාගේ සහ එම මහත්මියගේ" lines. */
